@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T00:39:41.177Z",
+  "generated_at": "2026-12-04T03:18:59.634Z",
   "username": "wangyehope",
   "source": "https://leetcode.com/graphql/",
-  "profile_ranking": 7331,
+  "profile_ranking": 7336,
   "solved": {
     "all": 1562,
     "easy": 424,
@@ -11,8 +11,8 @@
   },
   "contest": {
     "rating": 2212.372,
-    "global_ranking": 7347,
-    "total_participants": 894294,
+    "global_ranking": 7354,
+    "total_participants": 894850,
     "top_percentage": 0.87,
     "attended": 148,
     "badge": "Guardian"
